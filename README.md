@@ -34,3 +34,7 @@ Im Menü **Modell → Lua → Bremslicht** (pro Modell gespeichert):
 
 Die Quelle „Bremslicht“ direkt in einem Mischer für den LED-Kanal verwenden (Gewichtung 100 %).
 Alternativ als Bedingung über einen Logikschalter: **a > x**, a = Bremslicht, x = 0.
+
+## Lizenz
+
+[MIT](LICENSE)
